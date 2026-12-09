@@ -82,8 +82,6 @@ def huffman_compression(error_strings):
     # https://github.com/tannewt/huffman
     import huffman
 
-import utils.transport
-import utils.session
     all_strings = "".join(error_strings)
     cb = huffman.codebook(collections.Counter(all_strings).items())
 
